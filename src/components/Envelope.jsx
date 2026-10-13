@@ -175,7 +175,7 @@ export default function Envelope({ onOpened, festive }) {
               </motion.button>
               <div className="flex items-end gap-3 ml-auto">
                 <span className="font-display font-medium text-[14px] pb-3" style={{ color: "var(--text-2)" }}>Hurmat bilan,</span>
-                <Signature text="Aslzoda" delay={0.6} className="accent-text text-[clamp(2.4rem,5.5vw,3.4rem)] leading-none pr-3 pb-1" />
+                <Signature text="aslzoda" delay={0.6} className="accent-text text-[clamp(2.4rem,5.5vw,3.4rem)] leading-none pr-3 pb-1" />
               </div>
             </div>
           </motion.article>

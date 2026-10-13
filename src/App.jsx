@@ -157,7 +157,7 @@ export default function App() {
 
         <footer className="mt-[14vh] text-center">
           <p className="font-display font-bold text-[15px] uppercase tracking-[0.18em]" style={{ color: "var(--text-2)" }}>Created by</p>
-          <p className="mt-1 leading-none"><Signature text="Aslzoda" className="accent-text text-[clamp(3.2rem,8vw,5.4rem)] px-4 pb-2" delay={0.2} /></p>
+          <p className="mt-1 leading-none"><Signature text="aslzoda" className="accent-text text-[clamp(3.2rem,8vw,5.4rem)] px-4 pb-2" delay={0.2} /></p>
           <p className="mt-1 text-[14px]" style={{ color: "var(--text-2)" }}>Zafarbek Ustozga · 2026</p>
         </footer>
       </main>
