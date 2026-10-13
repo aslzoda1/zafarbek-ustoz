@@ -19,7 +19,7 @@ const CODE = [
   [V("  impact"), P(": "), S('"Infinite"')],
   [P("};")],
   [],
-  [C("// Result: Happy Birthday to the best Frontend Mentor! 🥂")],
+  [C("// Result: Happy Birthday to the best Mentor! 🥂")],
 ];
 const CMD = "zafarbekUstoz.getWishes()";
 

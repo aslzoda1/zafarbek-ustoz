@@ -135,7 +135,7 @@ export default function Envelope({ onOpened, festive }) {
             </motion.button>
             <motion.p className="mt-[7%] text-center font-display font-medium text-[13px] tracking-[0.32em] uppercase" style={{ color: "var(--text-2)" }}
               animate={{ opacity: phase === "closed" ? [0.45, 1, 0.45] : 0 }} transition={{ duration: 2.6, repeat: Infinity }}>
-              Maktubni ochish
+              Tabrikni ochish
             </motion.p>
           </motion.div>
         ) : (
@@ -145,27 +145,27 @@ export default function Envelope({ onOpened, festive }) {
             exit={{ opacity: 0, y: 140, scale: 0.42, rotateX: -20, filter: "blur(6px)", transition: { duration: 0.6, ease: EASE } }}
             transition={{ duration: 0.9, ease: SOFT }}
             className="glass-strong relative w-full max-w-[680px] rounded-[28px] px-[7%] pt-[7%] pb-[6%]">
-            <motion.button type="button" onClick={close} aria-label="Maktubni yopish"
+            <motion.button type="button" onClick={close} aria-label="Tabrikni yopish"
               whileHover={{ rotate: 90, scale: 1.08 }} whileTap={{ scale: 0.92 }}
               className="absolute right-[4%] top-[4%] z-10 grid place-items-center w-10 h-10 rounded-full glass outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
               <X size={18} strokeWidth={2} />
             </motion.button>
-            <p className="relative text-center font-display font-semibold text-[12px] tracking-[0.42em] uppercase" style={{ color: "var(--accent)" }}>✦&nbsp; Maktub &nbsp;✦</p>
+            <p className="relative text-center font-display font-semibold text-[12px] tracking-[0.42em] uppercase" style={{ color: "var(--accent)" }}>✦&nbsp; Congratulations &nbsp;✦</p>
             <div className="relative mt-[5%] mb-2"><Cake lit={lit} onBlow={blow} /></div>
             <p className="relative text-center text-[14px] font-medium h-5" style={{ color: "var(--text-2)" }}>
               {lit ? "Tilak qiling va shamlarni puflang" : "Tilagingiz qabul qilindi ✦"}
             </p>
             <h2 className="relative mt-[6%] text-center font-display font-extrabold tracking-[-0.045em] leading-[1.1] text-[clamp(1.5rem,3.8vw,2.5rem)]">
-              <SplitLetters text="Tug'ilgan kuningiz" delay={0.3} stagger={0.025} />{" "}
+              <SplitLetters text="Tavallud kuningiz" delay={0.3} stagger={0.025} />{" "}
               <SplitLetters text="muborak," accent delay={0.75} stagger={0.03} />{" "}
               <SplitLetters text="ustoz." delay={1} stagger={0.03} />
             </h2>
             <div className="hairline mx-auto my-[5%] w-[40%]" />
             <div className="relative space-y-4 text-[clamp(1rem,1.5vw,1.1rem)] leading-[1.8]" style={{ color: "var(--text)" }}>
-              <WordReveal delay={1.2} text="O'quvchingizdan Zafarbek ustozga! Front-End olamida bizga mantiq va go'zallikni birlashtirishni o'rgatganingiz uchun tashakkur!" />
-              <motion.p initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2.1, duration: 0.7 }} style={{ color: "var(--text-2)" }}>
-                Har bir <code className="font-code text-[0.9em] px-1.5 py-0.5 rounded-md" style={{ background: "var(--accent-soft)", color: "var(--accent)" }}>&lt;div&gt;</code> va har bir <code className="font-code text-[0.9em] px-1.5 py-0.5 rounded-md" style={{ background: "var(--accent-soft)", color: "var(--accent)" }}>function()</code> ortida sizning sabringiz va mehringiz bor. Kodlaringiz doim bugsiz, kunlaringiz doim yorug' bo'lsin!
-              </motion.p>
+              <WordReveal delay={1.2} text="Umringiz uzoq, fayzli va barokatli bo'lsin, mustahkam sog'lik, cheksiz baxt va quvonch hamma vaqt hamrohiz bo'lsin." />
+             <motion.p initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2.1, duration: 0.7 }} style={{ color: "var(--text-2)" }}>
+  Ko'nglingizdagi barcha orzu-niyatringizga, maqsadlarizga ortig'i bilan erishib yuring Inshallah bu yangi yoshizda
+</motion.p>
             </div>
             <div className="relative mt-[7%] flex flex-wrap items-end justify-between gap-4">
               <motion.button type="button" onClick={close} whileHover={{ y: -2 }} whileTap={{ scale: 0.96 }}

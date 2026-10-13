@@ -8,13 +8,13 @@ import { Code2, Gauge, Globe2, HeartHandshake, RotateCw } from "lucide-react";
 // tungi rejimda avtomatik iOS dark variantlariga (#0A84FF, #FF9F0A, #FF453A, #30D158) o'tadi.
 export const WISHES = [
   { id: "blue", color: "var(--ios-blue)", title: "Clean Logic", tag: "Toza mantiq", Icon: Code2,
-    text: "Har bir murakkab masalani sodda va go'zal yechimga aylantira olasiz. Clean Code — sizning imzoingiz!" },
+    text: "Dunyodagi eng yaxshi tilaklarimiz siz uchun!))" },
   { id: "orange", color: "var(--ios-orange)", title: "High Performance", tag: "Yuqori energiya", Icon: Gauge,
     text: "Energiyangiz har doim eng yuqori FPS'da, salomatligingiz 100% Lighthouse performansida bo'lsin!" },
   { id: "red", color: "var(--ios-red)", title: "Global Vision", tag: "Jahon miqyosi", Icon: Globe2,
-    text: "Sizning loyihalaringiz va shogirdlaringiz jahon miqyosida e'tirof etilsin!" },
+    text: "Muvaffaqiyatlar hamisha hamrohiz bo'lsin!)" },
   { id: "green", color: "var(--ios-green)", title: "Respect & Thanks", tag: "Hurmat va rahmat", Icon: HeartHandshake,
-    text: "Bizga bergan sabog'ingiz va sabringiz uchun chin dildan tashakkur!" },
+    text: "Biz shogirdlarizga ilm o'rgatishda charchamang, hamma vaqt sizni xursand qilish nasib qilsin)))" },
 ];
 
 // rangni shaffoflik bilan aralashtirish (light/dark ikkalasida ham ishlaydi)
