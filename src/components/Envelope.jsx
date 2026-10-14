@@ -164,7 +164,7 @@ export default function Envelope({ onOpened, festive }) {
             <div className="relative space-y-4 text-[clamp(1rem,1.5vw,1.1rem)] leading-[1.8]" style={{ color: "var(--text)" }}>
               <WordReveal delay={1.2} text="Umringiz uzoq, fayzli va barokatli bo'lsin, mustahkam sog'lik, cheksiz baxt va quvonch hamma vaqt hamrohiz bo'lsin." />
              <motion.p initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2.1, duration: 0.7 }} style={{ color: "var(--text-2)" }}>
-  Ko'nglingizdagi barcha orzu-niyatringizga, maqsadlarizga ortig'i bilan erishib yuring Inshallah bu yangi yoshizda
+  Inshallah bu yangi yoshizda ko'nglingizdagi barcha orzu-niyatringizga, maqsadlarizga ortig'i bilan erishib yuring.
 </motion.p>
             </div>
             <div className="relative mt-[7%] flex flex-wrap items-end justify-between gap-4">
