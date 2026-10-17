@@ -160,13 +160,50 @@ export default function Envelope({ onOpened, festive }) {
               <SplitLetters text="muborak," accent delay={0.75} stagger={0.03} />{" "}
               <SplitLetters text="ustoz." delay={1} stagger={0.03} />
             </h2>
-            <div className="hairline mx-auto my-[5%] w-[40%]" />
-            <div className="relative space-y-4 text-[clamp(1rem,1.5vw,1.1rem)] leading-[1.8]" style={{ color: "var(--text)" }}>
-              <WordReveal delay={1.2} text="Umringiz uzoq, fayzli va barokatli bo'lsin, mustahkam sog'lik, cheksiz baxt va quvonch hamma vaqt hamrohiz bo'lsin." />
-             <motion.p initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2.1, duration: 0.7 }} style={{ color: "var(--text-2)" }}>
-  Inshallah bu yangi yoshizda ko'nglingizdagi barcha orzu-niyatringizga, maqsadlarizga ortig'i bilan erishib yuring.
-</motion.p>
-            </div>
+           <div className="hairline mx-auto my-[5%] w-[40%]" />
+<div className="relative space-y-4 text-[clamp(1rem,1.5vw,1.1rem)] leading-[1.8]" style={{ color: "var(--text)" }}>
+  
+  {/* First text with soft glowing background */}
+  <div className="relative rounded-2xl px-5 py-4 overflow-hidden">
+    <div 
+      className="absolute inset-0 opacity-60"
+      style={{
+        background: "linear-gradient(135deg, rgba(255,215,150,0.18), rgba(255,180,200,0.14), rgba(180,220,255,0.16))",
+        backdropFilter: "blur(12px)",
+        border: "1px solid rgba(255,255,255,0.15)",
+        borderRadius: "1rem",
+      }}
+    />
+    <div className="relative font-bold tracking-wide">
+      <WordReveal 
+        delay={1.2} 
+        text="Umringiz uzoq, fayzli va barokatli bo'lsin, mustahkam sog'lik, cheksiz baxt va quvonch hamma vaqt hamrohiz bo'lsin." 
+      />
+    </div>
+  </div>
+
+  {/* Second text with elegant gradient background */}
+  <motion.div
+    initial={{ opacity: 0, y: 14 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ delay: 2.1, duration: 0.7 }}
+    className="relative rounded-2xl px-5 py-4 overflow-hidden"
+  >
+    <div 
+      className="absolute inset-0 opacity-50"
+      style={{
+        background: "linear-gradient(135deg, rgba(200,180,255,0.2), rgba(255,200,220,0.18), rgba(180,255,220,0.15))",
+        backdropFilter: "blur(12px)",
+        border: "1px solid rgba(255,255,255,0.12)",
+        borderRadius: "1rem",
+      }}
+    />
+    <p className="relative font-bold tracking-wide" style={{ color: "var(--text-2)" }}>
+      Inshallah bu yangi yoshizda ko'nglingizdagi barcha orzu-niyatringizga, maqsadlarizga ortig'i bilan erishib yuring.
+    </p>
+  </motion.div>
+
+</div>
             <div className="relative mt-[7%] flex flex-wrap items-end justify-between gap-4">
               <motion.button type="button" onClick={close} whileHover={{ y: -2 }} whileTap={{ scale: 0.96 }}
                 className="ring-chip relative glass rounded-full h-11 px-5 inline-flex items-center gap-2 font-display font-semibold text-[13px] tracking-[0.16em] uppercase outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
