@@ -15,7 +15,14 @@ npm install
 npm run dev      # http://localhost:5173
 npm run build    # dist/ papka tayyor bo'ladi
 ```
-
+<p align="left">
+  <a href="https://hbd-zafarbek-teacher.netlify.app/">
+    <img src="https://img.shields.io/badge/🎂_Open_Birthday_Card-Live_Demo-0A84FF?style=for-the-badge" alt="Live Demo" />
+  </a>
+  <a href="https://hbd-zafarbek-teacher.netlify.app/?festive=1">
+    <img src="https://img.shields.io/badge/✨_Festive_Mode-Preview-FF9F0A?style=for-the-badge" alt="Festive Mode" />
+  </a>
+</p>
 ## Deploy
 - **Vercel:** `npx vercel` yoki GitHub reponi vercel.com ga ulang.
 - **Netlify:** `npm run build`, keyin `dist/` papkani app.netlify.com/drop ga tashlang.
